@@ -5,7 +5,6 @@ import 'screens/login_screen.dart';
 import 'screens/signup_screen.dart';
 import 'screens/home_screen.dart';
 import 'screens/quiz_screen.dart';
-import 'screens/question_data.dart';
 import 'screens/manage_flashcards_screen.dart'
     '';
 
